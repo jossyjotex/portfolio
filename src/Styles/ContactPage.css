@@ -1,0 +1,55 @@
+.ContactPage h1 {
+    font-size: 56px;
+    font-family: 'Hammersmith One', sans-serif;
+}
+
+
+
+.ContactPage h3 {
+    background-color: #FFFFFF;
+    color: #F16529;
+    font-family: 'Hammersmith One', sans-serif;
+    display: inline;
+    font-size: 18px;
+    padding: 2px 1.5rem;
+}
+
+
+.ContactPage h5 {
+    font-size: 30px;
+    font-family: 'Hammersmith One', sans-serif;
+}
+
+
+
+@media screen and (min-width: 890px) {
+    .ContactPage {
+        margin: 0 2rem 0 6rem;
+    }
+
+    div .div {
+        width: 40rem;
+
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .ContactPage {
+        margin: 0 2rem 0 6rem;
+    }
+
+    div .div {
+        width: 40rem;
+
+    }
+
+    .general-contact-2 {
+        position: fixed;
+        width: 50%;
+    }
+
+    .general-contact-3 {
+        position: absolute;
+        right: 0;
+    }
+}
