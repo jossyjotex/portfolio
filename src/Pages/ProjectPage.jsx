@@ -18,7 +18,7 @@ const ProjectPage = () => {
             <Link to="/" className="text-decoration-none text-white">
               <h2 className="mb-5">JOSEPHINE.</h2>
             </Link>
-            <h3 className="d-inline px-4 py-1" style={{color: "#F16529",backgroundColor:"#FFFFFF", fontFamily: 'Hammersmith One', fontSize:"18px"}}>Full Stack Developer</h3>
+            <h3 className="d-inline px-4 py-1" style={{color: "#F16529",backgroundColor:"#FFFFFF", fontFamily: 'Hammersmith One', fontSize:"18px"}}>Frontend Developer</h3>
             <h1 className="mt-3" style={{fontFamily: 'Hammersmith One', fontSize:"46px"}}>MANASSEH JOSEPHINE</h1>
             <p className="lh-base" >
             Knowledgeable developer with proven success designing web pages <br /> that enhance functionality, Strong HTML and CSS programmer.
@@ -36,7 +36,7 @@ const ProjectPage = () => {
                  <p className="li "> Projects</p>
                 
               </Link>
-              <p className="d-flex gap-3">
+              {/* <p className="d-flex gap-3">
                   02{" "}
                   <img
                     src={Dash}
@@ -44,10 +44,10 @@ const ProjectPage = () => {
                     style={{ fontSize: "2rem", fontWeight: "10px" }}
                   />{" "}
                   <Download />{" "}
-                </p>
+                </p> */}
               <Link to="/contact" className="d-flex gap-3 text-decoration-none text-white">
                 
-                  03{" "}
+                  02{" "}
                   <img
                     src={Dash}
                     alt=""

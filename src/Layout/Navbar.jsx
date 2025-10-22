@@ -26,7 +26,7 @@ const Navbar = () => {
           <Link className="text-decoration-none text-white" to="/project">
             <li className="li">Project</li>
           </Link>
-          <Download/>
+          {/* <Download/> */}
           <Link className="text-decoration-none text-white" to="/contact">
             <li className="li">Contact</li>
           </Link>
